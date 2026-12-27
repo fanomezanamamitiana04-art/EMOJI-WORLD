@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8eaff">
+<title>Emoji World 💗</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="logo">💗</div>
+    <div>
+      <h1>Emoji World</h1>
+      <p>Asehoy amin'ny emojis ny fihetseham-ponao</p>
+    </div>
+    <button class="fav-top" onclick="showTiana indrindra()">♡</button>
+  </div>
+</header>
+
+<main>
+  <div class="welcome">
+    <h2>Asehoy ny ao am-ponao ✨</h2>
+    <p>Tadiavo ny emoji mifanaraka amin'ny fihetseham-ponao.</p>
+  </div>
+
+  <div class="search">
+    <span>🔍</span>
+    <input id="search" placeholder="Mitadiava emoji na fihetseham-po..." oninput="renderEmojis()">
+  </div>
+
+  <div class="section-title">
+    <h3>Sokajy</h3>
+  </div>
+
+  <div class="categories" id="categories"></div>
+
+  <div class="section-title results-title">
+    <h3 id="listTitle">Emojis rehetra</h3>
+    <span id="count">0 emojis</span>
+  </div>
+
+  <div class="emoji-list" id="emojiList"></div>
+</main>
+
+<nav>
+  <button class="active" onclick="showAll(this)">🏠<span>Fandraisana</span></button>
+  <button onclick="showTiana indrindra(this)">♡<span>Tiana indrindra</span></button>
+</nav>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
